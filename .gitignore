@@ -1,0 +1,18 @@
+# Dados brutos: material da disciplina, grandes demais para o repositório
+dados/
+*.csv
+
+# Arquivos de trabalho e checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Notebook de auditoria quebrado (usa colunas que não existem)
+notebooks/99_auditoria_completa*
+
+# Nunca subir credenciais
+.databrickscfg
+*.env
+.env*
